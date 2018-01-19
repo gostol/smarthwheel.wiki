@@ -1,0 +1,1 @@
+We have created [smart Shot blasting wheel](https://www.irsmartwheel.eu/) . It can be monitoring from the cloud server. In Cooperation with the main company [Surface Finishing Gostol TST](https://www.gostol-tst.eu/).
